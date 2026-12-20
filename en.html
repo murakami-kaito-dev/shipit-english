@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Japanese for Tech — ShipIt</title>
+<!-- 共有したときのカード（X・Slack・LINE など）。URL は公開先（公開リポジトリ shipit-english の en.html）に合わせてある -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://murakami-kaito-dev.github.io/shipit-english/en.html">
+<meta property="og:title" content="Business Japanese for Tech — learn the Japanese your team actually says">
+<meta property="og:description" content="Code reviews, Slack, standups and incident calls. 1,913 phrases, 14 courses, audio for every phrase. Free on iPhone.">
+<meta property="og:image" content="https://murakami-kaito-dev.github.io/shipit-english/en/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Learn the Japanese software engineers use at work: code reviews, Slack, standups and incident calls. 1,913 phrases, 14 courses, audio for every phrase. Free on iPhone.">
+<style>
+/* 英語の紹介ページ（下書き・2026-12-18）。公開先は公開リポジトリ shipit-english の en.html の予定。画像は screenshots_en_us の6枚 */
+:root{--bg:#FAF7EF;--card:#fff;--line:#E9E4D8;--fg:#1E1C33;--sub:#5D5A78;--indigo:#5B54E6;--edge:#D9D3C4}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#14131F;--card:#1E1C2E;--line:#33304A;--fg:#ECEAF8;--sub:#A9A6C4;--indigo:#A9A4FF;--edge:#2A2740}}
+:root[data-theme="dark"]{--bg:#14131F;--card:#1E1C2E;--line:#33304A;--fg:#ECEAF8;--sub:#A9A6C4;--indigo:#A9A4FF;--edge:#2A2740}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;line-height:1.6;padding:0 16px 56px}
+.wrap{max-width:960px;margin:0 auto}
+header{padding:48px 0 24px;text-align:center}
+.kicker{display:inline-block;font-size:13px;font-weight:700;color:var(--indigo);background:rgba(91,84,230,.1);padding:4px 12px;border-radius:999px}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.1;margin:14px 0 8px;letter-spacing:-.02em}
+.lead{font-size:clamp(17px,2.4vw,20px);color:var(--sub);max-width:640px;margin:0 auto 22px}
+.cta{display:inline-block;background:var(--indigo);color:#fff;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:14px;box-shadow:0 5px 0 #3E38B8}
+.cta:active{transform:translateY(3px);box-shadow:0 2px 0 #3E38B8}
+.badges{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;align-items:center}
+.badges img{height:54px;width:auto;display:block}
+.badge-fallback{display:inline-flex;align-items:center;gap:8px;height:54px;padding:0 16px;background:#000;color:#fff;border-radius:10px;border:1px solid #A6A6A6;line-height:1.05}
+.badge-fallback small{display:block;font-size:11px}
+.badge-fallback>span{font-size:21px;font-weight:600;text-align:left}
+.note{font-size:13px;color:var(--sub);margin-top:10px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0}
+.shots img{width:100%;border-radius:18px;border:1px solid var(--line);display:block}
+@media (max-width:640px){.shots{grid-template-columns:repeat(2,1fr)}}
+section{margin:40px 0}
+h2{font-size:24px;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 4px 0 var(--edge)}
+.card b{display:block;font-size:16px;margin-bottom:4px}
+.card span{color:var(--sub);font-size:14.5px}
+.courses{display:flex;flex-wrap:wrap;gap:8px}
+.courses span{background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px}
+.ex{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;margin:8px 0}
+.ex .ja{font-size:18px;font-weight:700}
+.ex .en{color:var(--sub);font-size:14.5px}
+footer{border-top:1px solid var(--line);padding-top:16px;font-size:13px;color:var(--sub);display:flex;flex-wrap:wrap;gap:16px}
+footer a{color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="kicker">For engineers on Japanese teams</span>
+  <h1>Business Japanese for Tech</h1>
+  <p class="lead">Learn the Japanese your teammates actually say in code reviews, Slack, standups and incident calls — five minutes a day.</p>
+  <div class="badges">
+    <!-- 公式のバッジ（Apple Marketing Tools のバッジをそのまま使う。形・色を変えない）。Android を出したら、ここに Google Play の公式バッジ「Get it on Google Play」を同じ高さで並べる -->
+    <a href="https://apps.apple.com/us/app/id6799681201"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" height="54" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'badge-fallback',innerHTML:'<svg viewBox=&quot;0 0 17 20&quot; width=&quot;20&quot; height=&quot;24&quot; aria-hidden=&quot;true&quot;><path fill=&quot;#fff&quot; d=&quot;M14.1 10.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9C3.6 4.8 2 5.8 1.1 7.4c-1.9 3.2-.5 8 1.3 10.6.9 1.3 1.9 2.7 3.3 2.6 1.3-.1 1.8-.9 3.4-.9s2 .9 3.4.8c1.4 0 2.3-1.3 3.2-2.6 1-1.5 1.4-2.9 1.4-3-.1 0-2.9-1.1-3-4.3zM11.5 3c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.2 1.2.1 2.3-.6 3-1.5z&quot;/></svg><span><small>Download on the</small>App Store</span>'}))"></a>
+  </div>
+  <p class="note">Free · iPhone · 1,913 phrases · audio for every phrase</p>
+</header>
+
+<div class="shots">
+  <img src="en/01.png" alt="Lesson: choose the meaning of a Japanese code-review phrase">
+  <img src="en/02.png" alt="Phrase list from Slack, PRs and meetings">
+  <img src="en/03.png" alt="14 courses, all free">
+  <img src="en/04.png" alt="Daily streak">
+  <img src="en/05.png" alt="Daily quests and treasure chests">
+  <img src="en/06.png" alt="Phrase garden">
+</div>
+
+<section>
+  <h2>Not textbook Japanese</h2>
+  <p>Every phrase comes from the situations engineers deal with every day. A few examples:</p>
+  <div class="ex"><div class="ja">テストが通ればこれで承認します</div><div class="en">This LGTM once the tests pass</div></div>
+  <div class="ex"><div class="ja">これは別途話し合いましょう</div><div class="en">Let's take this offline</div></div>
+  <div class="ex"><div class="ja">現在の影響範囲はどのくらいですか？</div><div class="en">What's the current impact?</div></div>
+</section>
+
+<section>
+  <h2>14 courses, all free</h2>
+  <div class="courses">
+    <span>Code Review</span><span>Git / CI/CD</span><span>Meetings / Standup</span><span>Slack Communication</span><span>Architecture / Design</span><span>Incident Response</span><span>Tech Interview</span><span>Sprint Planning</span><span>1on1 / Career</span><span>Remote / Async</span><span>Docs / Writing</span><span>Security &amp; Compliance</span><span>QA &amp; Testing</span><span>Refactoring &amp; Tech Debt</span>
+  </div>
+</section>
+
+<section>
+  <h2>How it works</h2>
+  <div class="grid">
+    <div class="card"><b>5-minute lessons</b><span>Match meanings, pair phrases and listen — one exercise at a time.</span></div>
+    <div class="card"><b>Remembers what you forget</b><span>Spaced repetition brings each phrase back right before you would forget it.</span></div>
+    <div class="card"><b>Audio for every phrase</b><span>Japanese audio for every phrase and example (AI text-to-speech), bundled in the app and playable offline.</span></div>
+    <div class="card"><b>Keep your streak</b><span>Daily goals, quests and a duck companion keep you coming back.</span></div>
+    <div class="card"><b>Lock Screen countdown</b><span>Haven’t studied yet tonight? From 10 PM, a Live Activity on your Lock Screen shows how long until your streak ends (iOS 17.2+, signed in).</span></div>
+  </div>
+  <p class="note">When the app asks which language you speak, choose “English” to study Japanese.</p>
+</section>
+
+<section style="text-align:center">
+  <div class="badges">
+    <!-- 公式のバッジ（Apple Marketing Tools のバッジをそのまま使う。形・色を変えない）。Android を出したら、ここに Google Play の公式バッジ「Get it on Google Play」を同じ高さで並べる -->
+    <a href="https://apps.apple.com/us/app/id6799681201"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" height="54" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'badge-fallback',innerHTML:'<svg viewBox=&quot;0 0 17 20&quot; width=&quot;20&quot; height=&quot;24&quot; aria-hidden=&quot;true&quot;><path fill=&quot;#fff&quot; d=&quot;M14.1 10.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9C3.6 4.8 2 5.8 1.1 7.4c-1.9 3.2-.5 8 1.3 10.6.9 1.3 1.9 2.7 3.3 2.6 1.3-.1 1.8-.9 3.4-.9s2 .9 3.4.8c1.4 0 2.3-1.3 3.2-2.6 1-1.5 1.4-2.9 1.4-3-.1 0-2.9-1.1-3-4.3zM11.5 3c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.2 1.2.1 2.3-.6 3-1.5z&quot;/></svg><span><small>Download on the</small>App Store</span>'}))"></a>
+  </div>
+</section>
+
+<footer>
+  <span>© 2026 ShipIt English</span>
+  <a href="privacy_en.html">Privacy Policy</a>
+  <a href="index.html">日本語</a>
+</footer>
+</div>
+</body>
+</html>
