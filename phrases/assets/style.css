@@ -1,31 +1,26 @@
-/* IT英語フレーズ辞典・Japanese for Engineers の見た目（2026-12-21 作り直し）。
-   デジタル庁デザインシステム（DADS β v2.18・design-tokens 2.1.0）に沿う:
-   - 色は DADS のトークンの値。文字と背景は 4.5:1 以上、意味のある線は 3:1 以上。アクセント（アプリのインディゴ）は App Store のボタンと音声のボタンだけ。
-   - 影は使わない（エレベーション 0）。角丸は 8px（スモール）にそろえる。グラデーション・パステルの背景・マーカーは使わない。
-   - 文字は 16px 以上（脚注だけ 14px）。本文の行の高さ 1.7・字間 0.02em。見出しは 1.5。
-   - リンクは青（Blue-1000）＋下線、訪問済みはマゼンタ（Magenta-900）。フォーカスは黒と黄（Yellow-300）の二重。
-   - 余白は 8px を単位（8・16・24・40・64）。 */
+/* IT英語フレーズ辞典・Japanese for Engineers の見た目（2026-12-21 夜に決め直し）。
+   アプリ「ShipIt English」の特色（温かい紙色・インディゴ・暖色の細い枠・押せる厚みのあるボタン・数字と札は等幅・
+   大きめの角丸・ダッキー）を残し、そのうえでデジタル庁デザインシステム（DADS β v2.18）の基準に合わせる。
+   確かめた基準（数字は計算した値）:
+   - 文字と背景 4.5:1 以上: 本文 #2A2740＝紙色に 13.4／補足 #6F6B80＝4.8／インディゴ #5B54E6＝5.1／訪問済み #6E3FA3＝6.8。
+   - 意味のある線 3:1 以上: 入力欄の枠 #8F8A7C＝3.2。カード・一覧の暖色の枠は飾りの区切り（中身の見出しと余白で構造を示す）。
+   - 影（エレベーション）: カード・一覧には付けない（DADS: 重なる要素以外は 0）。押せるボタン（App Store・音声）だけ、
+     アプリと同じ「下の厚み」を残す＝浮かせる影ではなく、押せることを示す形（ぼかしなし・押すと沈む）。
+   - 角丸: DADS の段階どおり。大きな面（カード・一覧）16px＝ラージ（横長）、ボタン 12px＝ミディアム（横長）、小さな部品 8px。
+   - 文字 16px 以上（札と脚注だけ 14px＝付随の情報）・本文の行の高さ 1.7・字間 0.02em・見出し 1.5。
+   - リンクは色＋下線（色だけに頼らない）。フォーカスは DADS の黒と黄の二重（変えない）。
+   - アクセントの塗りはボタンだけ。マーカーの塗り・グラデーションは使わない。 */
 :root {
   color-scheme: light dark;
-  --bg: #ffffff;            /* White */
-  --text: #1a1a1a;          /* Solid Gray 900 */
-  --sub: #4d4d4d;           /* Solid Gray 700（白に 8.5:1） */
-  --line: #949494;          /* Solid Gray 420（白に 3:1・意味のある線） */
-  --divider: #cccccc;       /* Solid Gray 200（区切り） */
-  --hover: #f2f2f2;         /* Solid Gray 50 */
-  --link: #00118f;          /* Blue 1000 */
-  --link-hover: #000071;    /* Blue 1100 */
-  --visited: #8b008b;       /* Magenta 900 */
-  --accent: #4b45d6;        /* アプリのインディゴ（白文字と 6.6:1） */
-  --accent-hover: #3a34b8;
-  --focus: #ffd43d;         /* Yellow 300 */
-  --focus-ring: #000000;
+  --bg: #FAF7EF; --surface: #FFFFFF; --border: #E9E4D8; --edge: #DDD6C6; --field: #8F8A7C;
+  --text: #2A2740; --sub: #6F6B80; --primary: #5B54E6; --primary-edge: #4038B8; --visited: #6E3FA3;
+  --soft: #EEEDFD; --focus: #FFD43D; --focus-ring: #000000;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #1a1a1a; --text: #f2f2f2; --sub: #cccccc; --line: #7f7f7f; --divider: #4d4d4d; --hover: #333333;
-    --link: #9db7f9; --link-hover: #c5d7fb; --visited: #ffaeff; --accent: #9db7f9; --accent-hover: #c5d7fb;
-    --focus-ring: #ffffff;
+    --bg: #15141C; --surface: #1F1E29; --border: #33313F; --edge: #0E0D13; --field: #8F8BA3;
+    --text: #ECEAF5; --sub: #A29FB5; --primary: #8F88FF; --primary-edge: #5B54E6; --visited: #C9A6FF;
+    --soft: #2A2850; --focus-ring: #FFFFFF;
   }
 }
 * { box-sizing: border-box; }
@@ -33,106 +28,101 @@ html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; background: var(--bg); color: var(--text);
   font-size: 16px; line-height: 1.7; letter-spacing: .02em; line-break: strict; overflow-wrap: anywhere;
-  font-family: "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Helvetica Neue", Arial, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Helvetica Neue", Arial, sans-serif;
 }
 main, .bar, .crumbs, footer { max-width: 720px; margin: 0 auto; padding: 0 16px; }
 main { padding-bottom: 40px; }
 p { text-wrap: pretty; }
 h1, h2, .cta-t { text-wrap: balance; }
 
-a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a { color: var(--primary); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:visited { color: var(--visited); }
-a:hover { color: var(--link-hover); text-decoration-thickness: 3px; }
+a:hover { text-decoration-thickness: 3px; }
 a:focus-visible, button:focus-visible, input:focus-visible {
-  outline: 4px solid var(--focus-ring); outline-offset: 2px; box-shadow: 0 0 0 2px var(--focus); border-radius: 4px;
+  outline: 4px solid var(--focus-ring); outline-offset: 2px; box-shadow: 0 0 0 2px var(--focus);
 }
 
-/* ヘッダー: 名前と、作り手の一言だけ */
-.bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--divider); }
-.brand { display: flex; align-items: center; gap: 8px; font-weight: 700; color: var(--text); text-decoration: none; }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 16px; padding-bottom: 8px; }
+.brand { display: flex; align-items: center; gap: 12px; font-weight: 800; color: var(--text); text-decoration: none; }
 .brand:visited { color: var(--text); }
 .brand img { border-radius: 8px; }
 .by { color: var(--sub); font-size: 14px; }
 
 /* パンくず: main の外に置き、長いときは折り返す（DADS） */
-.crumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 0 8px; padding: 0; margin: 16px 0 0; font-size: 16px; color: var(--sub); }
-.crumbs li + li::before { content: "/"; margin-right: 8px; color: var(--line); }
+.crumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 0 8px; padding: 0; margin: 8px 0 0; color: var(--sub); }
+.crumbs li + li::before { content: "›"; margin-right: 8px; color: var(--sub); }
 
-/* 見出しと本文 */
-.tag { font-size: 16px; color: var(--sub); margin: 24px 0 8px; }
+/* 札と数字は等幅（アプリと同じ Menlo） */
+.tag { font-family: ui-monospace, Menlo, monospace; font-size: 14px; letter-spacing: 0; color: var(--sub); margin: 24px 0 4px; }
 h1 { font-size: 28px; line-height: 1.5; letter-spacing: .01em; margin: 0; }
 main > h1:first-child { margin-top: 24px; }
 h2 { font-size: 20px; line-height: 1.5; margin: 40px 0 8px; }
 .lead { color: var(--sub); margin: 16px 0 24px; }
 section p { margin: 0; }
 
-/* フレーズの見出し: 枠で囲まず、大きな文字と下の区切り線だけ */
-.card { padding: 0 0 24px; border-bottom: 1px solid var(--divider); }
-.card .tag { margin-top: 24px; }
+/* フレーズのカードと例文のカード: 白い面＋暖色の細い枠（影なし）。音声のボタンはどちらも右上の同じ列 */
+.card, .example { background: var(--surface); border: 1.5px solid var(--border); border-radius: 16px; padding: 16px; }
+.card .tag { margin-top: 0; }
 .headline { display: flex; align-items: flex-start; gap: 16px; }
 .headline h1 { flex: 1; font-size: 32px; }
 .meaning { font-size: 20px; line-height: 1.5; font-weight: 700; margin: 8px 0 0; text-wrap: pretty; }
-
-/* 例文: 左の線で区切るだけ */
-.example { border-left: 4px solid var(--divider); padding: 4px 0 4px 16px; }
 .ex-en { display: flex; align-items: flex-start; gap: 16px; }
 .ex-en p { flex: 1; margin: 0; font-size: 18px; line-height: 1.6; }
 .ex-ja { color: var(--sub); margin: 8px 0 0; }
-mark { background: none; color: inherit; font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+mark { background: none; color: inherit; font-weight: 700; text-decoration: underline; text-decoration-color: var(--primary); text-decoration-thickness: 2px; text-underline-offset: 4px; }
 
-/* 音声のボタン: 枠線のボタン（DADS のアウトライン型）。押している間は塗り */
+/* 押せるボタン: アプリと同じ「下の厚み」。押すと沈む */
 .play {
-  flex: none; width: 48px; height: 48px; border-radius: 8px; cursor: pointer;
-  display: grid; place-items: center; background: var(--bg); color: var(--accent); border: 1px solid var(--accent);
+  flex: none; width: 48px; height: 48px; border-radius: 12px; border: 0; cursor: pointer;
+  display: grid; place-items: center; background: var(--soft); color: var(--primary);
+  box-shadow: 0 3px 0 var(--edge); transition: transform .08s, box-shadow .08s;
 }
 .play svg { fill: currentColor; }
-.play:hover { background: var(--hover); }
-.play.on { background: var(--accent); color: var(--bg); }
+.play:active, .play.on { transform: translateY(3px); box-shadow: none; }
+.play.on { background: var(--primary); color: #fff; }
 
-/* アプリへの案内: 区切り線で囲むだけ。色の塗りは App Store のボタンだけ */
-.cta { display: flex; gap: 16px; align-items: flex-start; margin: 40px 0 0; padding: 24px 0; border-top: 1px solid var(--divider); border-bottom: 1px solid var(--divider); }
-.cta img { border-radius: 8px; flex: none; }
+/* アプリへの案内: 白い面＋枠（塗りはボタンだけ） */
+.cta { display: flex; gap: 16px; align-items: flex-start; margin: 40px 0 0; padding: 24px 16px; background: var(--surface); border: 1.5px solid var(--border); border-radius: 16px; }
+.cta img { border-radius: 12px; flex: none; }
 .cta p { margin: 0; }
-.cta-t { font-weight: 700; font-size: 18px; line-height: 1.6; }
+.cta-t { font-weight: 800; font-size: 18px; line-height: 1.6; }
 .cta-s { color: var(--sub); margin-top: 4px !important; }
 .btn {
-  display: inline-flex; align-items: center; min-height: 48px; margin-top: 16px; padding: 8px 24px; border-radius: 8px;
-  font-weight: 700; background: var(--accent); color: #ffffff; text-decoration: none; border: 1px solid var(--accent);
+  display: inline-flex; align-items: center; min-height: 48px; margin-top: 16px; padding: 8px 24px; border-radius: 12px; font-weight: 800;
+  background: var(--primary); color: #fff; text-decoration: none; box-shadow: 0 4px 0 var(--primary-edge);
+  transition: transform .08s, box-shadow .08s;
 }
-.btn:visited { color: #ffffff; }
-.btn:hover { background: var(--accent-hover); color: #ffffff; text-decoration: underline; text-underline-offset: 3px; }
-@media (prefers-color-scheme: dark) { .btn, .btn:visited, .btn:hover { color: #1a1a1a; } }
+.btn:visited { color: #fff; }
+.btn:hover { text-decoration: underline; text-underline-offset: 3px; }
+.btn:active { transform: translateY(4px); box-shadow: none; }
+@media (prefers-color-scheme: dark) { .btn, .btn:visited { color: #15141C; } }
 
-/* 検索 */
 .search input {
   width: 100%; height: 48px; padding: 0 16px; font: inherit; color: var(--text);
-  background: var(--bg); border: 1px solid #767676; border-radius: 8px; -webkit-appearance: none;
+  background: var(--surface); border: 1.5px solid var(--field); border-radius: 12px; -webkit-appearance: none;
 }
-.search input::placeholder { color: #767676; }
+.search input::placeholder { color: var(--sub); }
 #none { color: var(--sub); }
 
-/* 一覧: 行の区切り線＋右の「›」で、押せることを色以外でも示す */
-.list { list-style: none; padding: 0; margin: 16px 0 0; border-top: 1px solid var(--divider); }
-.list li { border-bottom: 1px solid var(--divider); }
-.list a { position: relative; display: block; padding: 16px 40px 16px 8px; text-decoration: none; color: var(--text); }
+/* 一覧: 白い面＋暖色の枠（影なし）。行の区切りと右の「›」で、押せることを色以外でも示す */
+.list { list-style: none; padding: 0; margin: 16px 0 0; background: var(--surface); border: 1.5px solid var(--border); border-radius: 16px; overflow: hidden; }
+.list li + li { border-top: 1.5px solid var(--border); }
+.list a { position: relative; display: block; padding: 12px 40px 12px 16px; text-decoration: none; color: var(--text); }
 .list a:visited { color: var(--text); }
 .list a::after { content: "›"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%); font-size: 24px; color: var(--sub); }
-.list a:hover { background: var(--hover); }
+.list a:hover { background: var(--bg); }
 .list a:hover span { text-decoration: underline; text-underline-offset: 3px; }
-.list span { display: block; font-weight: 700; color: var(--link); }
+.list span { display: block; font-weight: 700; }
 .list small { display: block; color: var(--sub); font-size: 16px; }
 .more { margin-top: 16px !important; }
 
-/* 辞典の入口のコースの一覧 */
 .courses { list-style: none; padding: 0; margin: 16px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
-.courses a, .courses span { display: block; height: 100%; padding: 16px; border-radius: 8px; border: 1px solid var(--line); text-decoration: none; color: var(--text); }
+.courses a, .courses span { display: block; height: 100%; padding: 16px; border-radius: 16px; background: var(--surface); border: 1.5px solid var(--border); text-decoration: none; color: var(--text); }
 .courses a:visited { color: var(--text); }
-.courses a:hover { background: var(--hover); }
+.courses a:hover { background: var(--bg); }
 .courses a:hover b { text-decoration: underline; text-underline-offset: 3px; }
-.courses b { display: block; color: var(--link); }
-.courses small { display: block; color: var(--sub); font-size: 16px; }
-.courses .soon span { color: var(--sub); border-color: var(--divider); }
-.courses .soon b { color: var(--sub); }
+.courses b, .courses small { display: block; }
+.courses small { color: var(--sub); font-size: 14px; font-family: ui-monospace, Menlo, monospace; letter-spacing: 0; }
 
-footer { color: var(--sub); font-size: 14px; padding-top: 24px; padding-bottom: 64px; border-top: 1px solid var(--divider); margin-top: 40px; }
+footer { color: var(--sub); font-size: 14px; padding-top: 24px; padding-bottom: 64px; border-top: 1.5px solid var(--border); margin-top: 40px; }
 footer p { margin: 8px 0; }
