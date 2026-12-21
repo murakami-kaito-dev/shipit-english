@@ -1,0 +1,104 @@
+/* IT英語フレーズ辞典の見た目。アプリと同じ「温かい紙色・細い枠・下に厚みのあるボタン」。
+   余白はすべて4の倍数。同じ種類のものは同じ大きさ・同じ列にそろえる（2026-12-10 に点検）。 */
+:root {
+  color-scheme: light dark;
+  --bg: #FAF7EF; --surface: #FFFFFF; --border: #E9E4D8; --edge: #DDD6C6;
+  --text: #2A2740; --sub: #6F6B80; --primary: #5B54E6; --primary-edge: #4038B8;
+  --soft: #EEEDFD; --mark: #FFE9A8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15141C; --surface: #1F1E29; --border: #33313F; --edge: #0E0D13;
+    --text: #ECEAF5; --sub: #A29FB5; --primary: #8F88FF; --primary-edge: #5B54E6;
+    --soft: #2A2850; --mark: #6B5A1E;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; line-break: strict; overflow-wrap: anywhere; background: var(--bg); color: var(--text); line-height: 1.75;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Helvetica Neue", Arial, sans-serif;
+}
+a { color: var(--primary); }
+main, .bar, footer { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+main { padding-bottom: 24px; }
+main > h1:first-child { margin-top: 16px; }
+p { text-wrap: pretty; }
+h1, h2, .cta-t { text-wrap: balance; }
+.meaning { text-wrap: pretty; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+.bar { display: flex; align-items: center; justify-content: space-between; padding-top: 16px; padding-bottom: 8px; }
+.brand { display: flex; align-items: center; gap: 12px; font-weight: 800; color: var(--text); text-decoration: none; }
+.brand img { border-radius: 8px; }
+.by { color: var(--sub); font-size: .8rem; }
+
+.crumbs ol { list-style: none; display: flex; gap: 4px; padding: 0; margin: 8px 0 20px; font-size: .85rem; color: var(--sub); }
+.crumbs li { flex: none; white-space: nowrap; }
+.crumbs li + li::before { content: "›"; margin-right: 4px; color: var(--sub); }
+.crumbs a { text-decoration: none; }
+.crumbs a:hover { text-decoration: underline; }
+.crumbs [aria-current] { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+
+.tag { font-family: ui-monospace, Menlo, monospace; font-size: .78rem; color: var(--sub); margin: 0 0 4px; }
+h1 { font-size: 1.7rem; line-height: 1.35; margin: 0; overflow-wrap: anywhere; }
+h2 { font-size: 1.05rem; margin: 32px 0 8px; }
+.lead { color: var(--sub); margin: 12px 0 20px; }
+.headline { display: flex; align-items: flex-start; gap: 12px; }
+.headline h1 { flex: 1; }
+.meaning { font-size: 1.2rem; font-weight: 700; margin: 12px 0 0; }
+section p { margin: 0; }
+
+/* フレーズのカードと例文のカードは同じ形。音声のボタンは、どちらもカードの右上の同じ列に来る */
+.card, .example { background: var(--surface); border: 1.5px solid var(--border); border-radius: 16px; box-shadow: 0 3px 0 var(--edge); padding: 16px; }
+.ex-en { display: flex; align-items: flex-start; gap: 12px; }
+.ex-en p { flex: 1; margin: 0; font-size: 1.05rem; }
+.ex-ja { color: var(--sub); margin: 12px 0 0; }
+mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2px; margin: 0 -2px; }
+
+.play {
+  flex: none; width: 44px; height: 44px; border-radius: 12px; border: 0; cursor: pointer;
+  display: grid; place-items: center; background: var(--soft); color: var(--primary);
+  box-shadow: 0 3px 0 var(--border); transition: transform .08s, box-shadow .08s;
+}
+.play svg { fill: currentColor; }
+.play:active, .play.on { transform: translateY(3px); box-shadow: none; }
+.play.on { background: var(--primary); color: #fff; }
+
+.cta { display: flex; gap: 16px; align-items: flex-start; margin: 32px 0 0; padding: 20px 16px; background: var(--soft); border-radius: 16px; }
+.cta img { border-radius: 12px; flex: none; }
+.cta p { margin: 0; }
+.cta-t { font-weight: 800; font-size: 1.05rem; line-height: 1.5; }
+.cta-s { color: var(--sub); font-size: .82rem; margin-top: 4px !important; }
+.btn {
+  display: inline-block; margin-top: 12px; padding: 12px 24px; border-radius: 14px; font-weight: 800;
+  background: var(--primary); color: #fff; text-decoration: none; box-shadow: 0 4px 0 var(--primary-edge);
+  transition: transform .08s, box-shadow .08s;
+}
+.btn:active { transform: translateY(4px); box-shadow: none; }
+@media (prefers-color-scheme: dark) { .btn { color: #15141C; } }
+
+.search input {
+  width: 100%; height: 52px; padding: 0 20px; font-size: 1rem; color: var(--text);
+  background: var(--surface); border: 1.5px solid var(--border); border-radius: 26px; outline: none; -webkit-appearance: none;
+}
+.search input:focus { border-color: var(--primary); }
+#none { color: var(--sub); }
+
+.list { list-style: none; padding: 0; margin: 12px 0 0; background: var(--surface); border: 1.5px solid var(--border); border-radius: 16px; box-shadow: 0 3px 0 var(--edge); overflow: hidden; }
+.list li + li { border-top: 1.5px solid var(--border); }
+.list a { display: block; padding: 12px 16px; text-decoration: none; color: var(--text); }
+.list a:hover { background: var(--soft); }
+.list span { display: block; font-weight: 700; overflow-wrap: anywhere; }
+.list small { display: block; color: var(--sub); font-size: .85rem; }
+.more { margin-top: 16px !important; font-weight: 700; }
+
+.courses { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.btn:hover { filter: brightness(1.06); }
+.courses a:hover { background: var(--soft); }
+.courses a, .courses span { display: block; height: 100%; padding: 16px; border-radius: 16px; background: var(--surface); border: 1.5px solid var(--border); box-shadow: 0 3px 0 var(--edge); text-decoration: none; color: var(--text); }
+.courses b, .courses small { display: block; }
+.courses small { color: var(--sub); font-size: .8rem; font-family: ui-monospace, Menlo, monospace; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.courses .soon span { opacity: .55; box-shadow: none; }
+
+footer { color: var(--sub); font-size: .82rem; padding-top: 16px; padding-bottom: 40px; border-top: 1.5px solid var(--border); margin-top: 24px; }
+footer p { margin: 8px 0; }
