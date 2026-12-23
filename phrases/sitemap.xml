@@ -63,7 +63,7 @@
 <url><loc>https://shipitenglish.com/phrases/code-review/can-we-memoize-this-expensive-calculation/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/code-review/please-consider-extracting-this-inline-style-to-css-theme/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/code-review/is-this-exception-handling-too-broad/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/code-review/let-s-introduce-a-boundary-check-here/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/code-review/let-s-add-a-bounds-check-here/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/code-review/can-we-replace-this-magic-value-with-a-configured-setting/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/code-review/this-function-signature-is-getting-crowded/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/code-review/can-we-extract-this-widget-into-a-stateless-component/</loc></url>
@@ -93,8 +93,8 @@
 <url><loc>https://shipitenglish.com/phrases/code-review/we-should-probably-add-a-deprecation-warning/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/code-review/this-solution-handles-the-complexity-well/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/code-review/small-formatting-issue-here/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/code-review/this-introduces-a-regression-in-feature-x/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/code-review/could-this-be-simplified-using-library-x/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/code-review/this-introduces-a-regression/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/code-review/could-this-be-simplified-using-a-library/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/code-review/how-does-this-behave-under-high-load/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/code-review/is-this-naming-convention-consistent/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/code-review/ready-to-merge-after-these-minor-adjustments/</loc></url>
@@ -187,7 +187,7 @@
 <url><loc>https://shipitenglish.com/phrases/meetings/let-s-open-the-floor-for-questions/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/meetings/let-me-double-check-the-figures-before-confirming/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/meetings/we-are-running-short-on-time/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/meetings/let-s-table-this-motion-until-more-data-is-available/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/meetings/let-s-table-this-until-more-data-is-available/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/meetings/let-s-go-around-the-room-for-final-comments/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/meetings/can-you-speak-up-a-bit/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/meetings/let-s-recap-the-decisions-made-today/</loc></url>
@@ -212,7 +212,7 @@
 <url><loc>https://shipitenglish.com/phrases/meetings/let-s-take-a-minute-to-review-the-ticket-details/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/meetings/i-agree-with-this-technical-decision/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/meetings/who-is-driving-this-project-from-engineering/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/meetings/let-s-keep-this-technical-debate-async/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/meetings/let-s-take-this-technical-debate-async/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/meetings/can-you-send-out-a-calendar-invite/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/meetings/let-s-review-the-risk-register/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/meetings/i-need-to-drop-off-for-another-call/</loc></url>
@@ -237,14 +237,14 @@
 <url><loc>https://shipitenglish.com/phrases/meetings/i-just-merged-the-feature-branch/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/meetings/what-improvements-can-we-make-next-sprint/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/meetings/let-s-define-success-metrics-for-this-project/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/meetings/we-ve-hit-a-minor-roadblock-with-integration/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/meetings/we-ve-hit-a-minor-roadblock-with-the-integration/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/meetings/i-hear-your-point-but-i-m-concerned-about-x/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/meetings/that-s-a-good-point-but-it-s-outside-our-current-scope/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/meetings/could-you-please-elaborate-on-that-last-point/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/meetings/i-ll-create-a-ticket-to-track-this/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/meetings/we-re-10-minutes-over-so-let-s-wrap-this-up/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/meetings/this-might-be-better-suited-for-an-rfc/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/meetings/my-progress-is-on-hold-for-a-missing-api-endpoint/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/meetings/my-work-is-on-hold-until-the-api-endpoint-is-ready/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/meetings/what-aspects-of-our-workflow-worked-well/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/meetings/who-will-own-this-specific-task/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/meetings/i-ll-give-a-quick-update-on-my-current-progress/</loc></url>
@@ -292,8 +292,8 @@
 <url><loc>https://shipitenglish.com/phrases/slack/any-blockers/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/slack/bumping-this/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/slack/i-ll-be-afk-for-a-bit/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/slack/eod-eop/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/slack/taking-async/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/slack/eod-eow/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/slack/will-reply-async/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/slack/let-s-keep-this-in-the-thread/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/slack/tl-dr/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/slack/happy-to-chat-if-helpful/</loc></url>
@@ -327,7 +327,7 @@
 <url><loc>https://shipitenglish.com/phrases/slack/i-ll-review-this-by-eod/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/slack/please-check-the-pinned-messages-in-this-channel/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/slack/moving-this-thread-to-a-1on1-dm/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/slack/quick-update-the-hotfix-is-successfully-deployed/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/slack/quick-update-the-hotfix-has-been-deployed-successfully/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/slack/dropping-a-thread-for-q-a/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/slack/i-ll-be-afk-for-an-hour/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/slack/please-refer-to-the-thread-below-for-details/</loc></url>
@@ -342,7 +342,7 @@
 <url><loc>https://shipitenglish.com/phrases/slack/i-left-a-comment-on-your-pull-request/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/slack/dropping-the-staging-credentials-in-1password/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/slack/please-re-request-review-after-resolving-conflicts/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/slack/i-ll-be-working-focus-mode-for-the-next-two-hours/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/slack/i-ll-be-in-focus-mode-for-the-next-two-hours/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/slack/posting-a-quick-poll-in-the-channel/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/slack/check-out-the-thread-for-the-root-cause-summary/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/slack/i-ll-be-monitoring-alerts-during-this-window/</loc></url>
@@ -401,7 +401,7 @@
 <url><loc>https://shipitenglish.com/phrases/slack/dropping-this-here-for-the-record/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/slack/sorry-for-the-ping-but-this-is-time-sensitive/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/slack/threading-my-reply-to-keep-the-channel-clean/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/slack/noise-warning-long-message-incoming/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/slack/long-message-incoming/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/slack/feel-free-to-react-with-an-emoji-if-you-agree/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/slack/can-someone-with-context-weigh-in/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/slack/marking-this-resolved/</loc></url>
@@ -473,21 +473,21 @@
 <url><loc>https://shipitenglish.com/phrases/git-cicd/the-workflow-was-cancelled-due-to-a-newer-push/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/we-need-to-fix-the-deployment-environment-configuration/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/we-should-set-up-a-pre-commit-hook-for-linting/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/git-cicd/the-artifact-deployment-failed-due-to-network-timeout/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/git-cicd/the-artifact-deployment-failed-due-to-a-network-timeout/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/let-s-pin-the-github-actions-version-to-a-specific-sha/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/we-need-to-rotate-the-deploy-keys/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/the-staging-build-is-taking-longer-than-usual/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/let-s-set-up-a-status-check-rule-on-github/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/git-cicd/this-pr-has-uncommitted-submodule-changes/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/git-cicd/this-pr-references-an-unpushed-submodule-commit/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/we-need-to-clear-the-build-runner-cache/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/the-deployment-failed-due-to-an-expired-certificate/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/git-cicd/let-s-automate-the-version-release-tagging/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/git-cicd/let-s-automate-release-tagging/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/the-merge-queue-is-clogged/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/let-s-clean-up-the-commit-history/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/we-need-to-rebase-interactively/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/please-resolve-the-merge-conflict/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/can-you-cherry-pick-that-fix/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/git-cicd/we-need-to-revert-commit-hash/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/git-cicd/we-need-to-revert-that-commit/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/let-s-cut-a-release-branch/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/ci-is-consistently-failing/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/this-test-is-extremely-flaky/</loc></url>
@@ -497,13 +497,13 @@
 <url><loc>https://shipitenglish.com/phrases/git-cicd/never-force-push-to-shared-branches/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/please-squash-your-wip-commits/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/ready-for-production-deployment/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/git-cicd/are-ci-cd-secrets-configured/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/git-cicd/are-the-ci-cd-secrets-configured/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/merge-this-branch-into-main/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/debugging-the-pipeline-failure/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/promoting-to-production-now/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/let-s-rewrite-this-branch-history/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/the-build-failed-due-to-a-test-error/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/git-cicd/check-ci-environment-variables/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/git-cicd/check-the-ci-environment-variables/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/there-are-rebase-conflicts/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/we-initiated-a-manual-rollback/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/git-cicd/rebase-this-branch-against-main/</loc></url>
@@ -587,7 +587,7 @@
 <url><loc>https://shipitenglish.com/phrases/architecture/is-this-system-fault-tolerant/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/architecture/let-s-separate-read-and-write-operations/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/architecture/we-should-consider-a-multi-region-deployment-strategy/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/architecture/is-this-database-index-covering-our-query-pattern/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/architecture/does-this-database-index-cover-our-query-pattern/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/architecture/let-s-isolate-this-background-job-using-a-task-queue/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/architecture/we-should-adopt-an-event-driven-architecture/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/architecture/how-do-we-handle-state-persistence-across-restarts/</loc></url>
@@ -685,7 +685,7 @@
 <url><loc>https://shipitenglish.com/phrases/incident/we-ve-identified-the-root-cause/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/incident/the-incident-is-mitigated/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/incident/let-s-write-a-post-mortem/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/incident/we-need-to-implement-a-fix-forward/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/incident/we-need-to-fix-forward/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/incident/sending-out-a-customer-facing-status-update/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/incident/all-hands-on-deck/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/incident/let-s-add-more-observability/</loc></url>
@@ -726,7 +726,7 @@
 <url><loc>https://shipitenglish.com/phrases/incident/the-database-master-instance-failed-over/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/incident/we-are-seeing-packet-loss-between-microservices/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/incident/let-s-update-the-public-incident-post/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/incident/the-primary-database-hit-max-connection-limit/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/incident/the-primary-database-hit-its-max-connection-limit/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/incident/we-are-executing-a-dns-failover/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/incident/let-s-update-the-timeline-in-the-incident-log/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/incident/we-are-experiencing-a-cold-start-latency-spike/</loc></url>
@@ -759,7 +759,7 @@
 <url><loc>https://shipitenglish.com/phrases/incident/let-s-review-the-incident-runbook/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/incident/who-owns-the-communication-plan/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/incident/we-need-to-identify-potential-remediations/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/incident/let-s-get-an-eye-on-the-load-balancers/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/incident/let-s-keep-an-eye-on-the-load-balancers/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/incident/the-on-call-handoff-is-at-9-am/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/incident/has-customer-support-been-notified/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/incident/what-caused-the-incident-to-escalate/</loc></url>
@@ -845,7 +845,7 @@
 <url><loc>https://shipitenglish.com/phrases/interview/what-is-the-primary-tech-stack-for-this-team/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/interview/how-would-you-handle-high-concurrency/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/interview/what-was-the-hardest-technical-challenge-you-faced/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/interview/can-you-explain-the-difference-between-process-and-thread/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/interview/can-you-explain-the-difference-between-a-process-and-a-thread/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/interview/how-do-you-test-your-code/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/interview/what-is-your-experience-with-ci-cd-automation/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/interview/how-do-you-handle-disagreement-with-a-product-owner/</loc></url>
@@ -914,7 +914,7 @@
 <url><loc>https://shipitenglish.com/phrases/interview/i-actively-solicited-peer-feedback/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/interview/is-there-a-specific-target-audience/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/interview/it-s-a-balance-between-complexity-and-flexibility/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/interview/i-optimized-database-queries-resulting-in-x-improvement/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/interview/i-optimized-database-queries-resulting-in-an-x-improvement/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/interview/what-are-the-opportunities-for-career-advancement/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/interview/how-does-the-team-approach-testing/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/interview/my-experience-with-x-is-limited-but-i-m-a-quick-learner/</loc></url>
@@ -954,7 +954,7 @@
 <url><loc>https://shipitenglish.com/phrases/interview/do-we-have-a-preference-for-sql-or-nosql-here/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/interview/let-me-identify-the-bottleneck-first/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/interview/i-want-to-make-sure-my-solution-scales-horizontally/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/interview/that-s-outside-my-depth-but-here-s-how-i-d-approach-it/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/interview/that-s-outside-my-area-of-expertise-but-here-s-how-i-d-approach-it/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/interview/let-me-summarize-my-design-before-we-move-on/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/interview/could-you-clarify-what-success-looks-like-for-this-role/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/interview/what-does-the-on-call-rotation-look-like/</loc></url>
@@ -1023,7 +1023,7 @@
 <url><loc>https://shipitenglish.com/phrases/planning/let-s-adjust-our-velocity-based-on-team-pto/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/planning/this-ticket-requires-technical-refinement-before-estimation/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/planning/let-s-split-this-story-to-deliver-value-faster/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/planning/we-are-over-committed-for-this-sprint-capacity/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/planning/we-re-over-committed-for-this-sprint/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/planning/how-many-story-points-is-this-worth/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/planning/let-s-get-a-quick-thumbs-up-down-on-this/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/planning/are-we-committing-to-this-for-the-sprint/</loc></url>
@@ -1060,7 +1060,7 @@
 <url><loc>https://shipitenglish.com/phrases/planning/let-s-focus-on-the-core-user-journey/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/planning/who-s-taking-point-on-this-integration/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/planning/what-s-our-confidence-level-on-this-estimate/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/planning/we-need-to-haircut-our-commitments/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/planning/we-need-to-trim-our-commitments/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/planning/let-s-ensure-these-tickets-are-properly-groomed/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/planning/what-assumptions-are-we-making-here/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/planning/can-we-defer-this-to-the-next-sprint/</loc></url>
@@ -1089,7 +1089,7 @@
 <url><loc>https://shipitenglish.com/phrases/planning/let-s-timebox-this-spike-to-two-days/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/planning/what-s-our-capacity-this-sprint/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/planning/i-d-rather-under-promise-and-over-deliver/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/planning/let-s-park-this-and-revisit-next-planning/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/planning/let-s-park-this-and-revisit-it-at-next-planning/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/planning/this-depends-on-the-auth-work-landing-first/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/planning/let-s-pull-this-into-the-sprint-if-we-have-room/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/planning/what-s-the-definition-of-done-for-this/</loc></url>
@@ -1179,7 +1179,7 @@
 <url><loc>https://shipitenglish.com/phrases/career/what-s-the-typical-timeline-for-someone-at-my-level-to-reach-staff/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/career/i-want-to-ensure-my-impact-is-clearly-documented/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/career/i-could-use-some-help-unblocking-this-critical-path/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/career/i-wanted-to-give-a-shout-out-to-name-for-their-work-on-project/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/career/i-wanted-to-give-a-shout-out-to-sarah-for-her-work-on-the-auth-module/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/career/i-m-curious-about-the-opportunities-in-distributed-systems/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/career/can-you-help-me-understand-the-expectations-around-code-quality/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/career/i-m-keen-to-develop-my-skills-in-incident-management/</loc></url>
@@ -1210,7 +1210,7 @@
 <url><loc>https://shipitenglish.com/phrases/career/what-can-i-do-to-strengthen-my-promo-packet/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/career/i-m-happy-to-pair-on-that-with-you/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/career/we-should-celebrate-the-team-s-achievement/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/career/i-m-interested-in-learning-new-technology/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/career/i-m-interested-in-learning-rust/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/career/i-have-some-thoughts-on-our-team-s-direction/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/career/i-m-feeling-a-bit-swamped-right-now/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/career/i-appreciate-you-taking-the-time-to-explain/</loc></url>
@@ -1284,10 +1284,10 @@
 <url><loc>https://shipitenglish.com/phrases/remote-work/i-ll-be-working-remotely-from-a-public-space/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/i-ll-be-working-asynchronously-today-due-to-appointments/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/please-comment-on-the-google-doc-directly/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/remote-work/my-response-time-might-be-delayed-today/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/remote-work/my-responses-might-be-delayed-today/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/please-leave-your-comments-asynchronously/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/i-will-be-offline-during-my-commute/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/remote-work/let-s-keep-meeting-duration-to-25-minutes/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/remote-work/let-s-keep-meetings-to-25-minutes/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/i-will-post-my-daily-update-in-the-async-thread/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/please-record-the-meeting-if-i-can-t-make-it/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/i-am-available-via-mobile-slack-if-urgent/</loc></url>
@@ -1311,7 +1311,7 @@
 <url><loc>https://shipitenglish.com/phrases/remote-work/i-will-be-offline-for-focus-time-until-3-pm/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/please-use-threaded-replies-to-keep-discussions-organized/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/i-am-working-in-a-different-timezone-for-the-next-two-weeks/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/remote-work/let-s-default-to-public-channels-rather-than-direct-dms/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/remote-work/let-s-default-to-public-channels-rather-than-dms/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/i-m-stepping-away-for-a-bit/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/let-s-document-this-decision-in-the-rfc/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/my-connection-is-a-bit-spotty/</loc></url>
@@ -1330,7 +1330,7 @@
 <url><loc>https://shipitenglish.com/phrases/remote-work/my-status-is-set-to-away/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/this-needs-to-live-in-the-wiki/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/i-ll-ping-you-on-slack-tomorrow/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/remote-work/i-m-working-staggered-hours/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/remote-work/i-m-shifting-my-hours/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/we-have-a-short-sync-window/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/let-s-do-a-virtual-happy-hour/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/my-audio-is-cutting-in-and-out/</loc></url>
@@ -1353,7 +1353,7 @@
 <url><loc>https://shipitenglish.com/phrases/remote-work/please-use-emoji-reactions-for-acknowledgement/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/i-m-taking-tomorrow-off/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/my-video-is-pixelated-and-lagging/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/remote-work/let-s-keep-information-self-serve-in-the-wiki/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/remote-work/let-s-make-the-wiki-self-serve/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/could-we-convert-this-meeting-to-an-email/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/i-ll-be-working-from-a-caf-this-afternoon/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/please-share-that-in-the-relevant-slack-channel/</loc></url>
@@ -1389,7 +1389,7 @@
 <url><loc>https://shipitenglish.com/phrases/remote-work/ping-me-if-i-m-blocking-you/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/let-me-leave-async-feedback-on-the-doc/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/i-ll-hand-off-with-full-context-before-i-log-off/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/remote-work/let-s-avoid-scheduling-across-everyone-s-evening/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/remote-work/let-s-rotate-meeting-times-across-time-zones/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/could-you-confirm-you-got-this/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/i-ve-written-it-as-if-you-have-zero-context/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/remote-work/let-s-move-this-out-of-dms-into-a-channel/</loc></url>
@@ -1561,7 +1561,7 @@
 <url><loc>https://shipitenglish.com/phrases/tech-debt/this-code-is-hard-to-maintain/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/let-s-schedule-time-for-code-refactoring/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/we-need-to-upgrade-our-node-version/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/tech-debt/this-module-has-accumulated-too-many-technical-debts/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/tech-debt/this-module-has-accumulated-too-much-technical-debt/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/let-s-replace-this-deprecated-method-with-the-new-sdk-api/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/let-s-refactor-this-legacy-state-management/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/we-need-to-remove-deprecated-dependencies/</loc></url>
@@ -1584,7 +1584,7 @@
 <url><loc>https://shipitenglish.com/phrases/tech-debt/we-need-to-get-buy-in-for-this-refactor/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/let-s-chip-away-at-this-architectural-debt/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/this-cruft-is-slowing-down-development/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/tech-debt/we-should-extract-this-god-object/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/tech-debt/we-should-break-up-this-god-object/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/let-s-prune-unused-feature-branches/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/we-need-to-update-our-ci-cd-pipeline/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/we-re-doing-a-strangler-fig-migration/</loc></url>
@@ -1596,8 +1596,8 @@
 <url><loc>https://shipitenglish.com/phrases/tech-debt/we-need-to-port-this-feature-to-the-new-framework/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/the-cognitive-load-of-this-code-is-too-high/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/we-re-incurring-incidental-complexity/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/tech-debt/this-class-has-a-weak-encapsulation/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/tech-debt/let-s-resolve-these-technical-lint-warnings/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/tech-debt/this-class-has-weak-encapsulation/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/tech-debt/let-s-resolve-these-lint-warnings/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/it-s-delaying-our-feature-delivery/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/this-module-is-a-single-point-of-failure/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/our-local-development-setup-is-cumbersome/</loc></url>
@@ -1609,7 +1609,7 @@
 <url><loc>https://shipitenglish.com/phrases/tech-debt/there-s-a-lot-of-legacy-cruft-to-deal-with/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/we-need-to-sunset-this-old-service/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/this-tech-debt-is-impacting-developer-velocity/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/tech-debt/let-s-make-an-architectural-runway-for-future-features/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/tech-debt/let-s-build-out-the-architectural-runway-for-future-features/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/we-need-to-de-risk-this-component/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/this-code-needs-a-proper-abstraction-layer/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/we-re-implementing-a-gradual-rollout-for-this-change/</loc></url>
@@ -1622,7 +1622,7 @@
 <url><loc>https://shipitenglish.com/phrases/tech-debt/we-re-incurring-interest-on-our-tech-debt/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/we-need-to-shore-up-our-defensive-programming/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/this-feature-relies-on-an-outdated-sdk/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/tech-debt/let-s-remove-this-feature-flag-s-toggles/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/tech-debt/let-s-remove-this-feature-flag/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/we-need-to-address-the-tribal-knowledge-dependency/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/this-module-requires-significant-rework/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/tech-debt/we-should-simplify-this-complex-logic/</loc></url>
@@ -1701,7 +1701,7 @@
 <url><loc>https://shipitenglish.com/phrases/qa-testing/please-update-the-automated-test-environment-configuration/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/qa-testing/we-found-a-race-condition-in-the-async-state/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/qa-testing/the-test-environment-database-needs-a-seed-reset/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/qa-testing/let-s-add-end-to-end-tests-for-the-checkout-pipeline/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/qa-testing/let-s-add-end-to-end-tests-for-the-checkout-flow/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/qa-testing/this-test-failure-is-caused-by-a-network-timeout/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/qa-testing/we-need-to-mock-third-party-payment-gateway-responses/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/qa-testing/this-test-case-is-flaky-due-to-network-latency/</loc></url>
@@ -1709,7 +1709,7 @@
 <url><loc>https://shipitenglish.com/phrases/qa-testing/we-need-a-regression-test-suite-for-mobile-release-candidates/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/qa-testing/where-are-we-lacking-in-test-coverage/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/qa-testing/we-need-to-debug-this-flaky-test/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/qa-testing/can-you-provide-reproducible-steps/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/qa-testing/can-you-provide-repro-steps/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/qa-testing/let-s-review-the-test-plan/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/qa-testing/the-recent-commit-introduced-a-regression/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/qa-testing/did-you-consider-all-possible-edge-cases/</loc></url>
@@ -1815,7 +1815,7 @@
 <url><loc>https://shipitenglish.com/phrases/security/avoid-logging-sensitive-personal-data/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/security/ensure-api-tokens-are-stored-in-secure-storage/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/security/we-should-run-a-static-code-security-analysis/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/security/we-should-implement-ip-whitelisting/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/security/we-should-implement-ip-allowlisting/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/security/make-sure-to-sanitize-user-input/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/security/always-validate-jwt-signatures-on-the-server-side/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/security/we-need-to-scan-our-docker-images-for-vulnerabilities/</loc></url>
@@ -1853,7 +1853,7 @@
 <url><loc>https://shipitenglish.com/phrases/security/use-a-web-application-firewall-waf/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/security/restrict-egress-traffic-to-known-hosts/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/security/we-need-a-strong-password-policy/</loc></url>
-<url><loc>https://shipitenglish.com/phrases/security/report-any-unusual-activity-logs/</loc></url>
+<url><loc>https://shipitenglish.com/phrases/security/report-any-unusual-activity-in-the-logs/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/security/ensure-build-pipelines-are-secure/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/security/close-all-unused-network-ports/</loc></url>
 <url><loc>https://shipitenglish.com/phrases/security/this-service-requires-mutual-tls/</loc></url>

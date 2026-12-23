@@ -4,20 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Let&#x27;s implement a dead-letter queue for failed messages の意味と使い方｜設計・アーキテクチャの英語</title>
-<meta name="description" content="「Let&#x27;s implement a dead-letter queue for failed messages」は「失敗したメッセージ用にデッドレターキュー（DLQ）を実装しましょう」という意味。メッセージキュー（SQS, Rabbit…">
+<meta name="description" content="「Let&#x27;s implement a dead-letter queue for failed messages」は「失敗したメッセージ用にデッドレターキューを実装しましょう」という意味。メッセージキュー（SQS, RabbitMQ等）で…">
 <link rel="canonical" href="https://shipitenglish.com/phrases/architecture/let-s-implement-a-dead-letter-queue-for-failed-messages/">
 <meta name="apple-itunes-app" content="app-id=6799681201">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="ShipIt English IT英語フレーズ辞典">
 <meta property="og:title" content="Let&#x27;s implement a dead-letter queue for failed messages の意味と使い方｜設計・アーキテクチャの英語">
-<meta property="og:description" content="「Let&#x27;s implement a dead-letter queue for failed messages」は「失敗したメッセージ用にデッドレターキュー（DLQ）を実装しましょう」という意味。メッセージキュー（SQS, Rabbit…">
+<meta property="og:description" content="「Let&#x27;s implement a dead-letter queue for failed messages」は「失敗したメッセージ用にデッドレターキューを実装しましょう」という意味。メッセージキュー（SQS, RabbitMQ等）で…">
 <meta property="og:url" content="https://shipitenglish.com/phrases/architecture/let-s-implement-a-dead-letter-queue-for-failed-messages/">
 <meta property="og:image" content="https://shipitenglish.com/phrases/assets/icon.png">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="../../assets/icon.png">
 <link rel="apple-touch-icon" href="../../assets/icon.png">
 <link rel="stylesheet" href="../../assets/style.css?v=1f533d78">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Let's implement a dead-letter queue for failed messages", "description": "失敗したメッセージ用にデッドレターキュー（DLQ）を実装しましょう。メッセージキュー（SQS, RabbitMQ等）で処理失敗したメッセージを一時退避させるDLQ設計の提案。", "inLanguage": "en", "url": "https://shipitenglish.com/phrases/architecture/let-s-implement-a-dead-letter-queue-for-failed-messages/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "設計・アーキテクチャの英語フレーズ", "url": "https://shipitenglish.com/phrases/architecture/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Let's implement a dead-letter queue for failed messages", "description": "失敗したメッセージ用にデッドレターキューを実装しましょう。メッセージキュー（SQS, RabbitMQ等）で処理失敗したメッセージを一時退避させるDLQ設計の提案。", "inLanguage": "en", "url": "https://shipitenglish.com/phrases/architecture/let-s-implement-a-dead-letter-queue-for-failed-messages/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "設計・アーキテクチャの英語フレーズ", "url": "https://shipitenglish.com/phrases/architecture/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "IT英語フレーズ辞典", "item": "https://shipitenglish.com/phrases/"}, {"@type": "ListItem", "position": 2, "name": "設計・アーキテクチャの英語", "item": "https://shipitenglish.com/phrases/architecture/"}, {"@type": "ListItem", "position": 3, "name": "Let's implement a dead-letter queue for failed messages", "item": "https://shipitenglish.com/phrases/architecture/let-s-implement-a-dead-letter-queue-for-failed-messages/"}]}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-70QCY0LVY4"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-70QCY0LVY4');</script>
@@ -29,12 +29,12 @@
 <article>
 <div class="card"><p class="tag">Architecture ・ 56 / 130</p>
 <div class="headline"><h1 lang="en">Let&#x27;s implement a dead-letter queue for failed messages</h1><button class="play" type="button" data-src="../../audio/6927ea7106e5ca150b11f2e60ca54d5e95464a08.m4a" aria-label="フレーズの音声を再生"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><noscript><audio controls preload="none" src="../../audio/6927ea7106e5ca150b11f2e60ca54d5e95464a08.m4a"></audio></noscript></div>
-<p class="meaning">失敗したメッセージ用にデッドレターキュー（DLQ）を実装しましょう</p></div>
+<p class="meaning">失敗したメッセージ用にデッドレターキューを実装しましょう</p></div>
 <section><h2>使う場面</h2><p>メッセージキュー（SQS, RabbitMQ等）で処理失敗したメッセージを一時退避させるDLQ設計の提案。</p></section>
 <section><h2>例文</h2><div class="example"><div class="ex-en"><p lang="en">To inspect poison messages without stopping the worker, let&#x27;s implement a dead-letter queue.</p><button class="play" type="button" data-src="../../audio/57d926a7345d63f347ba61a8ceee812c08ffab62.m4a" aria-label="例文の音声を再生"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><noscript><audio controls preload="none" src="../../audio/57d926a7345d63f347ba61a8ceee812c08ffab62.m4a"></audio></noscript></div><p class="ex-ja">ワーカーを停止させずに異常メッセージを検査できるよう、デッドレターキューを実装しましょう。</p></div></section>
 </article>
 <aside class="cta"><img src="../../assets/icon.png" alt="" width="56" height="56"><div><p class="cta-t">このフレーズを含む設計・アーキテクチャの英語 130 個を、毎日5分で。</p><p class="cta-s">ShipIt English｜iPhone アプリ・無料で始められます</p><a class="btn" href="https://apps.apple.com/jp/app/id6799681201?ct=dict-architecture&amp;mt=8">App Store で見る</a></div></aside>
-<section><h2>近いフレーズ</h2><ul class="list"><li><a href="../we-should-adopt-a-cqrs-architecture-pattern/"><span lang="en">We should adopt a CQRS architecture pattern</span><small>CQRS（コマンドクエリ責務分離）アーキテクチャパターンを採用すべきです</small></a></li><li><a href="../how-do-we-preserve-data-consistency-during-network-partitions/"><span lang="en">How do we preserve data consistency during network partitions?</span><small>ネットワーク分割（障害）発生時、どのようにデータの一貫性を保持しますか？</small></a></li><li><a href="../we-should-use-a-distributed-transaction-manager/"><span lang="en">We should use a distributed transaction manager</span><small>分散トランザクションマネージャーを使用すべきです</small></a></li><li><a href="../is-this-data-model-fully-normalized/"><span lang="en">Is this data model fully normalized?</span><small>このデータモデルは完全に正規化されていますか？</small></a></li></ul><p class="more"><a href="../">設計・アーキテクチャの英語フレーズ 130 個をすべて見る</a></p></section>
+<section><h2>近いフレーズ</h2><ul class="list"><li><a href="../we-should-adopt-a-cqrs-architecture-pattern/"><span lang="en">We should adopt a CQRS architecture pattern</span><small>CQRSパターンを採用すべきです</small></a></li><li><a href="../how-do-we-preserve-data-consistency-during-network-partitions/"><span lang="en">How do we preserve data consistency during network partitions?</span><small>ネットワーク分断が起きたとき、データの一貫性をどう保ちますか？</small></a></li><li><a href="../we-should-use-a-distributed-transaction-manager/"><span lang="en">We should use a distributed transaction manager</span><small>分散トランザクションマネージャーを使用すべきです</small></a></li><li><a href="../is-this-data-model-fully-normalized/"><span lang="en">Is this data model fully normalized?</span><small>このデータモデルは完全に正規化されていますか？</small></a></li></ul><p class="more"><a href="../">設計・アーキテクチャの英語フレーズ 130 個をすべて見る</a></p></section>
 </main>
 <footer><p>フレーズ・例文・音声は、iPhone アプリ「ShipIt English」に収録しているものです。</p><p><a href="../../">辞典のトップ</a> ・ <a href="../../../">サポート</a> ・ <a href="../../../privacy.html">プライバシーポリシー</a></p></footer>
 <script src="../../assets/app.js?v=1f533d78" defer></script>
